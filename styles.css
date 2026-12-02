@@ -1,9 +1,9 @@
-
 .contact-btn {
   color: #333 !important;
   background-color: transparent !important;
   border-color: #FFD600 !important;
 }
+
 .contact-btn:hover {
   color: #333 !important;
   background-color: #FFD600 !important;
@@ -15,12 +15,23 @@
   background-color: transparent !important;
   border-color: #ffffff !important;
 }
+
 .work-btn:hover {
   color: #333 !important;
   background-color: #ffffff !important;
   border-color: #ffffff !important;
 }
 
-.bg-y {background-color: #FFD600;
-color: #333 !important;
+.bg-y {
+  background-color: #FFD600;
+  color: #333 !important;
+}
+
+.circle-y {
+  background-color: #ffffff;
+  background-image: url("SVG/circle-p.svg");
+  background-repeat: no-repeat;
+  background-position: right -100px top -150px;
+  background-size: 400px 400px;
+  min-height: 300px;
 }
