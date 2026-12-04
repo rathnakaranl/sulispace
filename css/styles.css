@@ -1,0 +1,64 @@
+.contact-btn {
+  color: #333 !important;
+  background-color: transparent !important;
+  border-color: #FFD600 !important;
+}
+.contact-btn:hover {
+  color: #333 !important;
+  background-color: #FFD600 !important;
+  border-color: #FFD600 !important;
+}
+
+.contact-btn.active {
+  color: #333 !important;
+  background-color: #FFD600 !important;
+  border-color: #FFD600 !important;
+}
+
+.work-btn {
+  color: #333 !important;
+  background-color: transparent !important;
+  border-color: #ffffff !important;
+}
+.work-btn:hover {
+  color: #333 !important;
+  background-color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+.bg-y {
+  background-color: #FFD600;
+  color: #333 !important;
+}
+.bg-k {
+  background-color: #000000;
+  color: #fff !important;
+}
+.circle-y {
+  background-color: #ffffff;
+  background-image: url("SVG/circle-p.svg");
+  background-repeat: no-repeat;
+  background-position: right -100px top -150px;
+  background-size: 400px 400px;
+  min-height: 300px;
+}
+.nav-link {
+  border-top: transparent 2px solid;
+  border-bottom: transparent 2px solid;
+  border-radius: 0 !important;
+}
+.nav-link:hover {
+  border-top: transparent 2px solid;
+  border-bottom: #FFD600 2px solid;
+}
+.nav-link.active 	{
+  border-top: transparent 2px solid;
+  border-bottom: #FFD600 2px solid;
+}
+.accordion, .accordion-radius, .accordion-border-radius {border-radius: 0 !important}
+.accordion-border-radius {border-radius: 0 !important;}
+.accordion-item {color: white !important; border: none !important;}
+.accordion-body {background-color: black !important;}
+.accordion-header {background-color: black !important;}
+
+/*.accordion-bg {background-color: black !important;}*/
+.accordion-active-color {background-color: blue !important;}
