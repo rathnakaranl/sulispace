@@ -159,13 +159,13 @@ export default function App() {
       <Header />
       <main>
         <Routes>
-          <Route path="/" element={<Page title={<>Good morning doesn't<br />just look <em>different.</em><br />It makes a difference.</>} />} />
+          <Route path="/" element={<Page title={<>Good design doesn't<br />just look <em>different.</em><br />It makes a difference.</>} />} />
           <Route path="/about" element={<Page title={<>We make ideas<br /><em>feel inevitable.</em></>} eyebrow="ABOUT SULISPACE" />} />
           <Route path="/services" element={<Page title={<>From first thought<br />to <em>finished form.</em></>} eyebrow="SERVICES" />} />
           <Route path="/work" element={<Page title={<>Selected work.<br /><em>Meaningful outcomes.</em></>} eyebrow="OUR WORK" />} />
           <Route path="/insights" element={<Page title={<>Notes on design,<br /><em>culture and clarity.</em></>} eyebrow="INSIGHTS" />} />
           <Route path="/contact" element={<Page title={<>Let's make<br /><em>something meaningful.</em></>} contact />} />
-          <Route path="*" element={<Page title={<>Page not found.<br /><em>Let's go m.</em></>} />} />
+          <Route path="*" element={<Page title={<>Page not found.<br /><em>Let's go home.</em></>} />} />
         </Routes>
       </main>
     </>
